@@ -3,12 +3,12 @@
 // Live Delhi infrastructure data from OpenStreetMap (© OSM contributors, ODbL)
 // via the free Overpass API. Re-run the script (or wait for the weekly GitHub
 // Action) to refresh.
-// Fetched: 2026-11-23T13:45:41.683Z
+// Fetched: 2026-11-30T14:27:53.583Z
 // ============================================================================
 
 import type { EnhancedProject } from './projectsData'
 
-export const liveProjectsFetchedAt = '2026-11-23T13:45:41.683Z'
+export const liveProjectsFetchedAt = '2026-11-30T14:27:53.583Z'
 
 export const liveProjects: EnhancedProject[] = [
   {
@@ -824,6 +824,138 @@ export const liveProjects: EnhancedProject[] = [
     "location": "Delhi",
     "department": "Delhi Metro Rail Corporation Limited",
     "impact": "Enables fast, affordable public transit and reduces road congestion."
+  },
+  {
+    "id": "osm-way-596346053",
+    "name": "Minto Bridge",
+    "category": "Bridges",
+    "lat": 28.636494,
+    "lng": 77.22231,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
+  },
+  {
+    "id": "osm-way-581546744",
+    "name": "Tilak Bridge",
+    "category": "Bridges",
+    "lat": 28.626004,
+    "lng": 77.240891,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
+  },
+  {
+    "id": "osm-way-1417151016",
+    "name": "Second Yamuna Bridge",
+    "category": "Bridges",
+    "lat": 28.614121,
+    "lng": 77.257578,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
+  },
+  {
+    "id": "osm-way-464312315",
+    "name": "Pul Mithaiwala",
+    "category": "Bridges",
+    "lat": 28.663236,
+    "lng": 77.215714,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
+  },
+  {
+    "id": "osm-way-1221372442",
+    "name": "Akshardham Setu",
+    "category": "Bridges",
+    "lat": 28.613564,
+    "lng": 77.283057,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
+  },
+  {
+    "id": "osm-way-772865916",
+    "name": "Sanjay Lake Jhoola Bridge",
+    "category": "Bridges",
+    "lat": 28.614399,
+    "lng": 77.294905,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
+  },
+  {
+    "id": "osm-way-1247523977",
+    "name": "Shri Hans Maharaj Setu",
+    "category": "Bridges",
+    "lat": 28.673774,
+    "lng": 77.14008,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
+  },
+  {
+    "id": "osm-way-1035763367",
+    "name": "Chaudhary Brahm Parkash Setu",
+    "category": "Bridges",
+    "lat": 28.683197,
+    "lng": 77.146373,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
+  },
+  {
+    "id": "osm-way-1162564498",
+    "name": "Signature Bridge",
+    "category": "Bridges",
+    "lat": 28.705535,
+    "lng": 77.231914,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
+  },
+  {
+    "id": "osm-way-782902028",
+    "name": "Mukarba Chowk Flyover",
+    "category": "Bridges",
+    "lat": 28.734833,
+    "lng": 77.155962,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
+  },
+  {
+    "id": "osm-way-1086956341",
+    "name": "meethapur and jaitpur",
+    "category": "Bridges",
+    "lat": 28.50031,
+    "lng": 77.314964,
+    "description": "Key bridge structure improving cross-connectivity around Delhi.",
+    "status": "handovered",
+    "type": "Bridge Structure",
+    "location": "Delhi",
+    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
   },
   {
     "id": "osm-way-74851427",
