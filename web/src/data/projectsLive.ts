@@ -3,12 +3,12 @@
 // Live Delhi infrastructure data from OpenStreetMap (© OSM contributors, ODbL)
 // via the free Overpass API. Re-run the script (or wait for the weekly GitHub
 // Action) to refresh.
-// Fetched: 2026-12-14T19:54:08.733Z
+// Fetched: 2026-12-21T11:05:47.249Z
 // ============================================================================
 
 import type { EnhancedProject } from './projectsEnhanced'
 
-export const liveProjectsFetchedAt = '2026-12-14T19:54:08.733Z'
+export const liveProjectsFetchedAt = '2026-12-21T11:05:47.249Z'
 
 export const liveProjects: EnhancedProject[] = [
   {
@@ -826,138 +826,6 @@ export const liveProjects: EnhancedProject[] = [
     "impact": "Enables fast, affordable public transit and reduces road congestion."
   },
   {
-    "id": "osm-way-596346053",
-    "name": "Minto Bridge",
-    "category": "Bridges",
-    "lat": 28.636494,
-    "lng": 77.22231,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
-    "id": "osm-way-581546744",
-    "name": "Tilak Bridge",
-    "category": "Bridges",
-    "lat": 28.626004,
-    "lng": 77.240891,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
-    "id": "osm-way-1417151016",
-    "name": "Second Yamuna Bridge",
-    "category": "Bridges",
-    "lat": 28.614121,
-    "lng": 77.257578,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
-    "id": "osm-way-464312315",
-    "name": "Pul Mithaiwala",
-    "category": "Bridges",
-    "lat": 28.663236,
-    "lng": 77.215714,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
-    "id": "osm-way-1221372442",
-    "name": "Akshardham Setu",
-    "category": "Bridges",
-    "lat": 28.613564,
-    "lng": 77.283057,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
-    "id": "osm-way-772865916",
-    "name": "Sanjay Lake Jhoola Bridge",
-    "category": "Bridges",
-    "lat": 28.614399,
-    "lng": 77.294905,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
-    "id": "osm-way-1247523977",
-    "name": "Shri Hans Maharaj Setu",
-    "category": "Bridges",
-    "lat": 28.673774,
-    "lng": 77.14008,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
-    "id": "osm-way-1035763367",
-    "name": "Chaudhary Brahm Parkash Setu",
-    "category": "Bridges",
-    "lat": 28.683197,
-    "lng": 77.146373,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
-    "id": "osm-way-1162564498",
-    "name": "Signature Bridge",
-    "category": "Bridges",
-    "lat": 28.705535,
-    "lng": 77.231914,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
-    "id": "osm-way-782902028",
-    "name": "Mukarba Chowk Flyover",
-    "category": "Bridges",
-    "lat": 28.734833,
-    "lng": 77.155962,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
-    "id": "osm-way-1086956341",
-    "name": "meethapur and jaitpur",
-    "category": "Bridges",
-    "lat": 28.50031,
-    "lng": 77.314964,
-    "description": "Key bridge structure improving cross-connectivity around Delhi.",
-    "status": "handovered",
-    "type": "Bridge Structure",
-    "location": "Delhi",
-    "impact": "Strengthens urban mobility and shortens travel across natural/rail barriers."
-  },
-  {
     "id": "osm-way-74851427",
     "name": "Shivaji Flyover",
     "category": "Flyovers",
@@ -1136,5 +1004,320 @@ export const liveProjects: EnhancedProject[] = [
     "type": "Flyover / Elevated Corridor",
     "location": "Delhi",
     "impact": "Cuts signal delays and improves peak-hour traffic throughput."
+  },
+  {
+    "id": "osm-way-38235181",
+    "name": "Chitragupta Road",
+    "category": "Road projects",
+    "lat": 28.641917,
+    "lng": 77.20866,
+    "description": "Active road construction near Delhi. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-672161237",
+    "name": "Ratan Lal Sahdev Marg",
+    "category": "Road projects",
+    "lat": 28.577971,
+    "lng": 77.236067,
+    "description": "Active road construction near Delhi — being built as a residential road. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction (residential)",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-1452560513",
+    "name": "Old Palam Road",
+    "category": "Road projects",
+    "lat": 28.582685,
+    "lng": 77.090539,
+    "description": "Active road construction near Delhi. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-1310466273",
+    "name": "GTB Road",
+    "category": "Road projects",
+    "lat": 28.676143,
+    "lng": 77.315512,
+    "description": "Active road construction near Delhi. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-1279024941",
+    "name": "Outer Ring Road",
+    "category": "Road projects",
+    "lat": 28.679291,
+    "lng": 77.094399,
+    "description": "Active road construction near Delhi. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-1559129941",
+    "name": "Dwarka Expressway-Vasant Kunj Twin Tunnel",
+    "category": "Road projects",
+    "lat": 28.516657,
+    "lng": 77.12205,
+    "description": "Active road construction near Delhi — being built as a trunk road. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction (trunk)",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-1097257591",
+    "name": "Jwala Mill Marg",
+    "category": "Road projects",
+    "lat": 28.503814,
+    "lng": 77.068672,
+    "description": "Active road construction near Delhi. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-1573259696",
+    "name": "Basanti Marg",
+    "category": "Road projects",
+    "lat": 28.518685,
+    "lng": 77.036109,
+    "description": "Active road construction near Delhi. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-1573259697",
+    "name": "Palam Vihar Road",
+    "category": "Road projects",
+    "lat": 28.518655,
+    "lng": 77.036081,
+    "description": "Active road construction near Delhi. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-1563401086",
+    "name": "HUDA Garden",
+    "category": "Road projects",
+    "lat": 28.473677,
+    "lng": 77.055669,
+    "description": "Active road construction near Delhi. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-264256640",
+    "name": "UER III (80 m)",
+    "category": "Road projects",
+    "lat": 28.655636,
+    "lng": 76.968694,
+    "description": "Active road construction near Delhi. Live from OpenStreetMap construction mapping.",
+    "status": "ongoing",
+    "type": "Road Under Construction",
+    "location": "Delhi",
+    "impact": "Will enhance connectivity and reduce travel time once opened to traffic."
+  },
+  {
+    "id": "osm-way-1548439800",
+    "name": "Delhi Metro construction",
+    "category": "Smart city projects",
+    "lat": 28.614204,
+    "lng": 77.220205,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-1218426668",
+    "name": "Common Central Secretariat",
+    "category": "Smart city projects",
+    "lat": 28.615438,
+    "lng": 77.221793,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-1548439790",
+    "name": "Ministry of external affair construction",
+    "category": "Smart city projects",
+    "lat": 28.621381,
+    "lng": 77.225454,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-1201558793",
+    "name": "GPRA Sarojini Nagar Type 2",
+    "category": "Smart city projects",
+    "lat": 28.580202,
+    "lng": 77.196912,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-1201558785",
+    "name": "GPRA Sarojini Nagar Type 4",
+    "category": "Smart city projects",
+    "lat": 28.578868,
+    "lng": 77.195354,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-1201558784",
+    "name": "GPRA Sarojini Nagar Type 5",
+    "category": "Smart city projects",
+    "lat": 28.576844,
+    "lng": 77.19404,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-1201558796",
+    "name": "GPRA Colony",
+    "category": "Smart city projects",
+    "lat": 28.574932,
+    "lng": 77.186379,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-350830711",
+    "name": "Boys' Hostel",
+    "category": "Smart city projects",
+    "lat": 28.683027,
+    "lng": 77.211474,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "department": "Hindu College",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-1421398322",
+    "name": "Nextra Commercial Site",
+    "category": "Smart city projects",
+    "lat": 28.618796,
+    "lng": 77.28822,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-1361568806",
+    "name": "Proposed aerospace museum",
+    "category": "Smart city projects",
+    "lat": 28.570463,
+    "lng": 77.12708,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-313544637",
+    "name": "Marriot Marquis",
+    "category": "Smart city projects",
+    "lat": 28.549664,
+    "lng": 77.121473,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-1313204371",
+    "name": "Chattarpur Golden Line Metro Station",
+    "category": "Smart city projects",
+    "lat": 28.506196,
+    "lng": 77.172726,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "department": "Delhi Metro Rail Corporation",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-895444951",
+    "name": "noida habitai center",
+    "category": "Smart city projects",
+    "lat": 28.549028,
+    "lng": 77.323368,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-1273171314",
+    "name": "Kiran Nadar Museum of Art and Cultural Center",
+    "category": "Smart city projects",
+    "lat": 28.531875,
+    "lng": 77.107098,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "impact": "Ongoing urban development contributing to the city’s growth."
+  },
+  {
+    "id": "osm-way-189447678",
+    "name": "Bharat Vandana Park",
+    "category": "Smart city projects",
+    "lat": 28.571184,
+    "lng": 77.059077,
+    "description": "Active construction/redevelopment site in Delhi, currently in progress.",
+    "status": "ongoing",
+    "type": "Active Development Site",
+    "location": "Delhi",
+    "department": "DDA",
+    "impact": "Ongoing urban development contributing to the city’s growth."
   }
 ]
